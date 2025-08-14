@@ -1,0 +1,22 @@
+{
+  "repositories": [
+    {
+      "owner": "microsoft",
+      "name": "vscode",
+      "description": "Visual Studio Code repository",
+      "isShared": false
+    },
+    {
+      "owner": "facebook",
+      "name": "react",
+      "description": "React JavaScript library",
+      "isShared": true
+    },
+    {
+      "owner": "nodejs",
+      "name": "node",
+      "description": "Node.js JavaScript runtime",
+      "isShared": false
+    }
+  ]
+}
